@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tejas Borde - Software Engineer Portfolio">
+    <title>Tejas Borde | Software Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">TB</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-label">
+                        <span>Software Engineer</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <div class="line-wrapper">
+                            <span class="line">Tejas</span>
+                        </div>
+                        <div class="line-wrapper">
+                            <span class="line">Borde</span>
+                        </div>
+                    </h1>
+                    <div class="hero-subtitle">
+                        <p>Building scalable systems and innovative solutions</p>
+                    </div>
+                    <div class="hero-social-links">
+                        <a href="https://github.com/tejasborde" class="social-circle" target="_blank"
+                            rel="noopener noreferrer" title="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/tejasborde" class="social-circle" target="_blank"
+                            rel="noopener noreferrer" title="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:tejasborde99@gmail.com" class="social-circle" title="Email">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                        </a>
+                        <a href="tel:7888008290" class="social-circle" title="Phone">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="profile-photo-container">
+                        <img src="tejas-borde.jpeg" alt="Tejas Borde" class="profile-photo">
+                        <div class="profile-photo-border"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container-fluid">
+            <div class="section-header">
+                <h2 class="section-number">01</h2>
+                <h2 class="section-title-large">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-block education-block">
+                    <div class="block-header">
+                        <span class="block-icon">🎓</span>
+                        <h3 class="block-title">Education</h3>
+                    </div>
+                    <div class="education-content" id="educationContent"></div>
+                </div>
+                <div class="about-block skills-block">
+                    <div class="block-header">
+                        <span class="block-icon">⚡</span>
+                        <h3 class="block-title">Skills & Expertise</h3>
+                    </div>
+                    <div class="skills-content" id="skillsContent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container-fluid">
+            <div class="section-header">
+                <h2 class="section-number">02</h2>
+                <h2 class="section-title-large">Experience</h2>
+            </div>
+            <div class="experience-list" id="experienceList"></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container-fluid">
+            <div class="section-header">
+                <h2 class="section-number">03</h2>
+                <h2 class="section-title-large">Featured Projects</h2>
+            </div>
+        </div>
+        <div class="projects-wrapper">
+            <div class="projects-scroll" id="projectsScroll"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container-fluid">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>© 2025 Tejas Borde</p>
+                    <p class="footer-tagline">Designed & Developed with passion</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Back to Top ↑</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    <script src="data.js"></script>
+    <script>
+        // Portfolio rendering
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('🚀 Portfolio initializing...');
+
+            if (typeof portfolioData === 'undefined') {
+                console.error('❌ portfolioData not loaded!');
+                return;
+            }
+
+            console.log('✅ Data loaded successfully');
+
+            // Render Education
+            try {
+                const { institution, degree, affiliation, duration, gpa } = portfolioData.education;
+                document.getElementById('educationContent').innerHTML = `
+                    <div class="education-institution">${institution}</div>
+                    <div class="education-affiliation">${affiliation}</div>
+                    <div class="education-degree">${degree}</div>
+                    <div class="education-duration">${duration}</div>
+                    <div class="education-gpa">GPA: ${gpa}</div>
+                `;
+                console.log('✅ Education rendered');
+            } catch (e) {
+                console.error('❌ Education error:', e);
+            }
+
+            // Render Skills
+            try {
+                const { languages, frameworks, databases, cloud, versionControl, tools } = portfolioData.skills;
+                const skillCategories = [
+                    { title: 'Languages', items: languages },
+                    { title: 'Frameworks & Libraries', items: frameworks },
+                    { title: 'Databases', items: databases },
+                    { title: 'Cloud & DevOps', items: cloud },
+                    { title: 'Version Control', items: versionControl },
+                    { title: 'Tools & IDEs', items: tools }
+                ];
+
+                const html = skillCategories.map(category => `
+                    <div class="skill-category" data-total="${category.items.length}">
+                        <div class="skill-category-title">
+                            <span>${category.title}</span>
+                        </div>
+                        <div class="skill-tags">
+                            ${category.items.map((skill, idx) => `<span class="skill-tag${idx >= 3 ? ' hidden-skill' : ''}">${skill}</span>`).join('')}
+                        </div>
+                        ${category.items.length > 3 ? `<div class="skill-toggle">+${category.items.length - 3} more</div>` : ''}
+                    </div>
+                `).join('');
+
+                document.getElementById('skillsContent').innerHTML = html;
+
+                // Add click handlers for skill toggle buttons
+                setTimeout(() => {
+                    document.querySelectorAll('.skill-toggle').forEach(toggle => {
+                        toggle.addEventListener('click', function (e) {
+                            e.preventDefault();
+                            e.stopPropagation();
+
+                            const category = this.parentElement;
+                            const isExpanded = category.classList.contains('expanded');
+                            const total = parseInt(category.dataset.total);
+
+                            category.classList.toggle('expanded');
+
+                            if (isExpanded) {
+                                this.textContent = `+${total - 3} more`;
+                            } else {
+                                this.textContent = 'Show less';
+                            }
+
+                            console.log('Toggle clicked, expanded:', !isExpanded);
+                        });
+                    });
+                    console.log('✅ Toggle buttons initialized:', document.querySelectorAll('.skill-toggle').length);
+                }, 100);
+
+                console.log('✅ Skills rendered');
+            } catch (e) {
+                console.error('❌ Skills error:', e);
+            }
+
+            // Render Experience Timeline
+            try {
+                const html = portfolioData.experience.map((exp, index) => `
+                    <div class="timeline-item">
+                        <div class="timeline-date">${exp.duration}</div>
+                        <div class="timeline-dot ${exp.current ? 'current' : ''}"></div>
+                        <div class="timeline-content ${exp.current ? 'current' : ''}">
+                            <div class="experience-header">
+                                <div class="experience-company">${exp.company}</div>
+                                <div class="experience-position">${exp.position}</div>
+                            </div>
+                            <ul class="experience-achievements">
+                                ${exp.achievements.map(achievement => `<li>${achievement}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `).join('');
+
+                document.getElementById('experienceList').innerHTML = html;
+                console.log('✅ Experience rendered');
+            } catch (e) {
+                console.error('❌ Experience error:', e);
+            }
+
+            // Render Projects
+            try {
+                const html = portfolioData.projects.map(project => `
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-icon">${project.icon}</span>
+                            <h3 class="project-title">${project.title}</h3>
+                            <div class="project-tech">
+                                ${project.technologies.map(tech => `<span class="tech-tag">${tech}</span>`).join('')}
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <ul class="project-description">
+                                ${project.description.map(desc => `<li>${desc}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `).join('');
+
+                document.getElementById('projectsScroll').innerHTML = html;
+                console.log('✅ Projects rendered');
+            } catch (e) {
+                console.error('❌ Projects error:', e);
+            }
+
+            console.log('🎉 Portfolio loaded successfully!');
+        });
+
+        // Simple navigation functionality
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        if (navToggle) {
+            navToggle.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Custom Cursor
+        const cursor = document.querySelector('.cursor');
+        const cursorFollower = document.querySelector('.cursor-follower');
+
+        if (cursor && cursorFollower) {
+            let mouseX = 0, mouseY = 0;
+            let followerX = 0, followerY = 0;
+
+            // Track mouse position
+            document.addEventListener('mousemove', (e) => {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+
+                // Update main cursor immediately
+                cursor.style.left = mouseX + 'px';
+                cursor.style.top = mouseY + 'px';
+            });
+
+            // Animate follower with delay
+            function animateFollower() {
+                const delay = 0.15;
+                followerX += (mouseX - followerX) * delay;
+                followerY += (mouseY - followerY) * delay;
+
+                cursorFollower.style.left = followerX + 'px';
+                cursorFollower.style.top = followerY + 'px';
+
+                requestAnimationFrame(animateFollower);
+            }
+            animateFollower();
+
+            // Add active state on clickable elements
+            const clickables = document.querySelectorAll('a, button, .btn-magnetic, .social-circle, .skill-toggle, .project-card');
+            clickables.forEach(el => {
+                el.addEventListener('mouseenter', () => {
+                    cursorFollower.classList.add('active');
+                });
+                el.addEventListener('mouseleave', () => {
+                    cursorFollower.classList.remove('active');
+                });
+            });
+
+            // Hide cursor when leaving window
+            document.addEventListener('mouseleave', () => {
+                cursor.style.opacity = '0';
+                cursorFollower.style.opacity = '0';
+            });
+
+            document.addEventListener('mouseenter', () => {
+                cursor.style.opacity = '1';
+                cursorFollower.style.opacity = '1';
+            });
+        }
+    </script>
+</body>
+
+</html>
